@@ -1,1 +1,4 @@
 .DS_Store
+edit.py
+.edit-backups/
+.index.html.tmp
